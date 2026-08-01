@@ -28,23 +28,12 @@ const projects: Project[] = [
     desc: "A simple iOS app to learn reading music notes",
   },
 ];
-
-const skills = ["👨‍💻 Code", "🎹 Piano", "🎮 Games"];
 ---
 
 <div class="flex flex-col items-center min-h-screen font-mono">
   <div class="w-full max-w-md overflow-hidden">
     <div class="flex flex-col items-center p-8">
       <h1 class="text-4xl font-bold mb-4 text-gray-800">Dunkbing</h1>
-      <div class="flex flex-wrap justify-center gap-2 mb-4">
-        {
-          skills.map((skill) => (
-            <span class="bg-gray-200 px-3 py-1 rounded-full font-medium text-sm sm:text-base">
-              {skill}
-            </span>
-          ))
-        }
-      </div>
       <div class="flex items-center mb-6 text-gray-600">
         <Icon name="map-pin" class="mr-2 w-6 h-6" />
         <span>Hanoi, Vietnam</span>
@@ -81,9 +70,6 @@ const skills = ["👨‍💻 Code", "🎹 Piano", "🎮 Games"];
       </div>
     </div>
     <div class="w-full">
-      <h2 class="text-xl font-bold mb-4 text-gray-800 text-center">
-        My Projects
-      </h2>
       {
         projects.map((project) => (
           <a
