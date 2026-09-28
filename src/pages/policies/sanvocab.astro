@@ -7,11 +7,12 @@ import Layout from "../../layouts/Layout.astro";
     <h1 class="text-3xl font-bold text-blue-600 mb-4">
       San Vocab Privacy Policy
     </h1>
-    <p class="italic text-gray-500 mb-6">Last Updated: September 2026</p>
+    <p class="italic text-gray-500 mb-6">Last Updated: September 29, 2026</p>
 
     <p class="mb-6">
       San Vocab is a vocabulary app that lets you photograph everyday things,
-      cut them out into stickers, and learn the English word for each one —
+      cut them out into stickers, and learn the word for each one in English,
+      Japanese, or Chinese —
       with pronunciation, a definition, a translation, examples, and related
       words — logged to a calendar. This policy explains what data the app uses
       and when. We designed San Vocab to keep your words on your device by
@@ -59,6 +60,27 @@ import Layout from "../../layouts/Layout.astro";
     <p class="mb-4">
       Words and example sentences are read aloud with the speech voices built
       into iOS, on your device. No audio or text is sent to us for this.
+    </p>
+
+    <h2 class="text-2xl font-semibold text-green-600 mb-3">
+      Pronunciation Check (optional)
+    </h2>
+    <p class="mb-4">
+      When you tap the microphone on a word, San Vocab listens for a few seconds
+      and uses Apple's speech recognition to check how you said it. Recognition
+      runs on your device for supported languages; otherwise Apple processes
+      the audio under
+      <a href="https://www.apple.com/legal/privacy/" class="text-blue-600 hover:underline"
+        >Apple's privacy policy</a
+      >. We never receive or store your voice.
+    </p>
+
+    <h2 class="text-2xl font-semibold text-green-600 mb-3">
+      Word Export
+    </h2>
+    <p class="mb-4">
+      "Export words" creates a CSV file of your words on your device and opens
+      the share sheet; it goes only where you choose to send it.
     </p>
 
     <h2 class="text-2xl font-semibold text-green-600 mb-3">
@@ -115,10 +137,14 @@ import Layout from "../../layouts/Layout.astro";
         <strong>Notifications</strong> — only if you enable daily reminders or
         the weekly summary.
       </li>
+      <li>
+        <strong>Microphone &amp; Speech Recognition</strong> — only when you tap
+        the microphone to check your pronunciation.
+      </li>
     </ul>
     <p class="mb-4">
       Permissions are requested only when needed, and the app does not use your
-      camera or photos in the background.
+      camera, photos, or microphone in the background.
     </p>
 
     <h2 class="text-2xl font-semibold text-green-600 mb-3">
@@ -131,8 +157,9 @@ import Layout from "../../layouts/Layout.astro";
       </li>
       <li>
         <strong>Apple</strong> — Vision (on-device cutout), iOS speech voices
-        (on-device pronunciation), iCloud/CloudKit (optional sync), and In-App
-        Purchase (subscriptions).
+        (on-device pronunciation), Speech recognition (optional pronunciation
+        check), iCloud/CloudKit (optional sync), and In-App Purchase
+        (subscriptions).
       </li>
     </ul>
 
