@@ -67,11 +67,11 @@ import Layout from "../../layouts/Layout.astro";
     <p class="mb-4">
       When you tap the microphone on a word, San Vocab records up to a few
       seconds of audio and sends it over a secure connection to our service,
-      together with the word and your chosen language. The service uses
-      Google's Gemini model to judge how the word was pronounced and returns
-      tips to the app. The recording is used only to produce that feedback; we
-      do not store it, use it to identify you, or sell it. Nothing is recorded
-      unless you tap the microphone.
+      together with the word. The service uses Microsoft Azure AI Speech
+      (Pronunciation Assessment) to score how the word was pronounced and
+      returns the scores to the app. The recording is used only to produce that
+      feedback; we do not store it, use it to identify you, or sell it. Nothing
+      is recorded unless you tap the microphone.
     </p>
 
     <h2 class="text-2xl font-semibold text-green-600 mb-3">
@@ -152,8 +152,11 @@ import Layout from "../../layouts/Layout.astro";
     <ul class="list-disc list-inside mb-4 space-y-2">
       <li>
         <strong>Google</strong> — the Gemini model (word lookup, only when you
-        tap "Find the word"; pronunciation feedback, only when you tap the
-        microphone) and Google AdMob (ads in the free version).
+        tap "Find the word") and Google AdMob (ads in the free version).
+      </li>
+      <li>
+        <strong>Microsoft</strong> — Azure AI Speech (pronunciation scoring,
+        only when you tap the microphone).
       </li>
       <li>
         <strong>Apple</strong> — Vision (on-device cutout), iOS speech voices
