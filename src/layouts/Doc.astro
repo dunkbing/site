@@ -1,0 +1,25 @@
+---
+// Plain rendering for markdown pages: frontmatter `title`, body is the page.
+const { frontmatter } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{frontmatter.title}</title>
+    {frontmatter.description && <meta name="description" content={frontmatter.description} />}
+    <style is:global>
+      body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #222; background: #fff; }
+      h1, h2, h3 { line-height: 1.25; }
+      h2 { margin-top: 2rem; }
+      a { color: #0645ad; }
+      @media (prefers-color-scheme: dark) { body { color: #ddd; background: #111; } a { color: #8ab4f8; } }
+    </style>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,80 @@
+---
+layout: ../../layouts/Doc.astro
+title: "Kanaji App Privacy Policy"
+---
+
+# Kanaji App Privacy Policy
+
+Last Updated: October 17, 2026
+
+Kanaji is an app for learning to write Japanese: hiragana, katakana, kanji and vocabulary, with stroke-by-stroke checking and spaced repetition. This policy explains what data the app uses and when. Your decks and progress stay on your device by default; the free version shows ads, and a few optional features involve other services, all described below.
+
+## Information We Collect
+
+Kanaji has no account and no sign-in. We do not ask for your name, email, or any personal profile. Your decks, review history, statistics and settings are stored on your device.
+
+## On-Device Features
+
+Stroke checking, handwriting search ("draw to search"), reading words aloud (your device's built-in Japanese voice) and, on supported Apple devices, memory stories and "Why?" explanations (Apple Intelligence) all run on your device. What you draw, and the text used for these features, is not sent to us.
+
+## Advertising
+
+The free version shows ads through Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect device and usage information, such as your device's advertising identifier, IP address (used for approximate location), and ad interactions, as described in [Google's Privacy & Terms](https://policies.google.com/technologies/partner-sites).
+
+- **Consent:** where the law requires it (for example in the EEA, the UK and some US states), the app asks for your consent before any ad loads, through Google's consent form. You can change or withdraw your choice anytime in Settings > Privacy choices.
+- **Tracking (iPhone and iPad):** the app asks for permission to use your device's advertising identifier, via Apple's App Tracking Transparency prompt. If you decline, you still see ads, but they are less personalized. You can change this in iOS Settings > Privacy & Security > Tracking.
+- **Android:** you can reset or delete your advertising ID in your device's Google settings.
+- Kanaji Pro removes all ads.
+
+## Analytics
+
+We use Vexo to collect anonymous usage statistics (for example which screens are used, session length, device model, operating system and app version) to find bugs and improve the app. This data is not linked to your identity and is not used for advertising.
+
+## Purchases
+
+Kanaji Pro is a one-time purchase through Apple's In-App Purchase or Google Play Billing. Payments are processed by Apple or Google; we never receive your payment details. We use RevenueCat to check whether Pro is unlocked, using an anonymous app user ID and your purchase receipt.
+
+## Sync & Backup (optional)
+
+- **iCloud (iPhone and iPad):** if enabled, your decks and progress sync through your own private iCloud account. This data is governed by Apple's privacy policy; we cannot access it.
+- **Android backup:** Android may back up your decks and progress to your Google account, under your device's backup settings. We cannot access it.
+- **Backup files:** "Export" creates a file on your device and goes only where you choose to send it.
+
+## WaniKani Import (optional)
+
+If you import your kanji from WaniKani, the API token you enter is sent only to WaniKani's servers to read your progress. It is not stored and not sent to us.
+
+## Bug Reports
+
+If you send a bug report from Settings, the title and description you write are sent to our issue tracker on GitHub, together with your device model, operating system version and app version. Nothing is sent unless you submit a report; please don't include personal information in it.
+
+## Notifications & Widgets
+
+Daily reminders are scheduled on your device, only if you enable them. Home-screen widgets read your review counts and streak from a private container on your device.
+
+## Third-Party Services
+
+- **Google**: AdMob (ads), Play Billing and Android backup.
+- **Apple**: In-App Purchase, iCloud, Apple Intelligence (on device).
+- **RevenueCat**: purchase status.
+- **Vexo**: anonymous usage analytics.
+- **WaniKani** (optional import) and **GitHub** (bug reports you submit).
+
+## Children's Privacy
+
+Kanaji is not directed at children under 13 and does not knowingly collect personal information from them.
+
+## Your Choices
+
+You control your data. Delete decks at any time, and deleting the app removes everything stored on your device. You can manage ad consent in Settings > Privacy choices (where available), ad tracking in your device settings, and iCloud sync and reminders in the app's Settings.
+
+## Changes to This Policy
+
+We may update this privacy policy from time to time. The "Last Updated" date above reflects the latest version.
+
+## Contact
+
+Questions about this policy? Email [bing@db99.dev](mailto:bing@db99.dev).
+
+— Kanaji
+
