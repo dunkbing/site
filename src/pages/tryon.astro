@@ -1,0 +1,83 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const seo = {
+  title: "Tryon: AI Outfit Try-On | iPhone & Android app",
+  description:
+    "See clothes on you before you buy. Add a selfie and a photo of an outfit and Tryon shows you wearing it in seconds. 3 free tries, no sign-up.",
+  url: "https://dunkbing.dev/tryon",
+};
+const ink = "#2A172E";
+const accent = "#D94773";
+const paper = "#FAF4EE";
+
+const shots = [
+  { src: "/tryon/1.jpg", alt: "Try on any outfit" },
+  { src: "/tryon/2.jpg", alt: "Style a whole rack at once" },
+  { src: "/tryon/3.jpg", alt: "Your closet, always with you" },
+  { src: "/tryon/4.jpg", alt: "Photos stay on your phone" },
+];
+const features = [
+  ["Any outfit", "Snap a shop rack or a flat-lay. Tryon finds each piece and styles every one on you."],
+  ["Your closet", "Save clothes and selfies, then mix and match. Everything lives on your phone."],
+  ["Private", "No account, no ads, no tracking. Photos are processed to make the result and never stored."],
+  ["11 languages", "English, Tiếng Việt, Español, Français, Deutsch, Português, Indonesia, ไทย, 日本語, 한국어, 简体中文."],
+];
+---
+
+<Layout title={seo.title} description={seo.description} canonical={seo.url} ogImage="https://dunkbing.dev/tryon/1.jpg" themeColor={ink}>
+  <div class="min-h-screen" style={`background:${paper};color:${ink};`}>
+    <header class="max-w-5xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="/tryon" class="flex items-center gap-3">
+        <img src="/tryon-icon.png" alt="Tryon" class="w-10 h-10 rounded-xl" />
+        <span class="text-xl font-bold">Tryon</span>
+      </a>
+      <nav class="flex gap-6 text-sm font-medium opacity-70">
+        <a href="#support">Support</a>
+        <a href="/policies/tryon">Privacy</a>
+      </nav>
+    </header>
+
+    <section class="max-w-5xl mx-auto px-6 pt-10 pb-16 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold italic" style="font-family: Georgia, serif;">See clothes on you first.</h1>
+      <p class="mt-5 text-lg max-w-xl mx-auto opacity-80">
+        Add a selfie and a photo of any outfit, and Tryon shows you wearing it in seconds. 3 free tries, no sign-up.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="https://apps.apple.com/app/id6838449354" class="px-6 py-3 rounded-full text-white font-semibold" style={`background:${ink};`}>App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=dunkbing.dev.tryonhaul" class="px-6 py-3 rounded-full text-white font-semibold" style={`background:${accent};`}>Google Play</a>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-6 pb-16">
+      <div class="flex gap-5 overflow-x-auto snap-x pb-4">
+        {shots.map((s) => <img src={s.src} alt={s.alt} loading="lazy" class="snap-center h-[34rem] w-auto rounded-3xl shadow-lg shrink-0" />)}
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-6 pb-16 grid gap-6 md:grid-cols-2">
+      {features.map(([t, d]) => (
+        <div class="rounded-2xl p-6 bg-white/70">
+          <h2 class="text-xl font-semibold">{t}</h2>
+          <p class="mt-2 opacity-80">{d}</p>
+        </div>
+      ))}
+    </section>
+
+    <section id="support" class="max-w-3xl mx-auto px-6 pb-16">
+      <h2 class="text-2xl font-bold">Support</h2>
+      <ul class="mt-4 space-y-3 opacity-90">
+        <li><strong>Credits:</strong> 1 credit styles 1 piece of clothing. New users get 3 free. Packs are one-time purchases and never expire.</li>
+        <li><strong>New phone or missing credits:</strong> Sign in to iCloud (iPhone) or Google (Android) and reopen the app. Credits follow your account.</li>
+        <li><strong>A try-on failed:</strong> The credit is refunded automatically. Try a clearer, well-lit photo where the outfit is fully visible.</li>
+        <li><strong>Refunds:</strong> Ask Apple or Google Play.</li>
+        <li><strong>Contact:</strong> <a class="underline" href="mailto:bing@db99.dev">bing@db99.dev</a></li>
+      </ul>
+    </section>
+
+    <footer class="max-w-5xl mx-auto px-6 py-8 text-sm opacity-60 flex justify-between">
+      <span>© 2026 Dunkbing</span>
+      <a href="/policies/tryon">Privacy policy</a>
+    </footer>
+  </div>
+</Layout>
