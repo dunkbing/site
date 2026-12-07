@@ -5,7 +5,7 @@ title: "Kanaji App Privacy Policy"
 
 # Kanaji App Privacy Policy
 
-Last Updated: October 17, 2026
+Last Updated: December 7, 2026
 
 Kanaji is an app for learning to write Japanese: hiragana, katakana, kanji and vocabulary, with stroke-by-stroke checking and spaced repetition. This policy explains what data the app uses and when. Your decks and progress stay on your device by default; the free version shows ads, and a few optional features involve other services, all described below.
 
@@ -28,7 +28,13 @@ The free version shows ads through Google AdMob. To serve and measure ads, the G
 
 ## Analytics
 
-We use Vexo to collect anonymous usage statistics (for example which screens are used, session length, device model, operating system and app version) to find bugs and improve the app. This data is not linked to your identity and is not used for advertising.
+We use Google Analytics for Firebase to understand how the app is used and to measure our own ad campaigns. It collects:
+
+- an app-instance identifier created by the app (not your name or email);
+- events such as app opens, screens viewed and completed practice sessions;
+- device model, operating system, app version, language and approximate location (derived from your IP address).
+
+We use this data to fix problems, improve the app, and see which of our ads (for example on Google Ads) lead to installs and first practice sessions. On iPhone and iPad, your device's advertising identifier is only used if you allow tracking in the App Tracking Transparency prompt. This data is processed by Google as described in [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). We don't sell it, and we can't see what you write or draw in the app.
 
 ## Purchases
 
@@ -54,10 +60,9 @@ Daily reminders are scheduled on your device, only if you enable them. Home-scre
 
 ## Third-Party Services
 
-- **Google**: AdMob (ads), Play Billing and Android backup.
+- **Google**: AdMob (ads), Google Analytics for Firebase (analytics and ad measurement), Play Billing and Android backup.
 - **Apple**: In-App Purchase, iCloud, Apple Intelligence (on device).
 - **RevenueCat**: purchase status.
-- **Vexo**: anonymous usage analytics.
 - **WaniKani** (optional import) and **GitHub** (bug reports you submit).
 
 ## Children's Privacy
