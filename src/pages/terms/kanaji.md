@@ -20,7 +20,7 @@ If you got the app from the Apple App Store, Apple's [Standard End User License 
 The app is free to download and shows ads. Kanaji Pro is an optional one-time in-app purchase that removes ads and unlocks unlimited custom decks. It is not a subscription.
 
 - Payment is handled by Apple or Google, not by us. Refunds follow their policies: request them from Apple or Google.
-- Kanaji Pro is tied to the Apple or Google account you bought it with. Use "Restore purchases" in the app to get it back on a new device.
+- Kanaji Pro is tied to the Apple or Google account you bought it with.
 - The free version's limits (such as the number of custom decks) may change in future versions.
 
 ## Your Data
