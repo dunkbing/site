@@ -1,40 +1,46 @@
 ---
 import Icon from "./Icon.astro";
 
-type Project = { url: string; name: string; desc: string };
+type Project = { url: string; name: string; desc: string; icon: string };
 
 const projects: Project[] = [
   {
     url: "https://dearsql.dev/",
     name: "DearSQL",
+    icon: "/icons/dearsql.png",
     desc: "Fast and native database client",
   },
   {
     url: "https://dunkbing.dev/kanaji",
     name: "Kanaji - Kanji Learning",
+    icon: "/icons/kanaji.png",
     desc:
       "A kanji learning app for iOS, featuring spaced repetition and quizzes.",
   },
   {
     url: "https://dunkbing.dev/tryon",
     name: "Tryon",
+    icon: "/icons/tryon.png",
     desc: "See clothes on you first: AI outfit try-on for iOS and Android",
   },
   {
     url: "https://heoagent.app",
     name: "Heo Agent",
+    icon: "/icons/heo.png",
     desc: "Talk to your money: expense tracker for iPhone and Android, with Claude and ChatGPT",
   },
   {
     url:
       "https://apps.apple.com/app/apple-store/id6727017255?pt=127348166&ct=db99&mt=8",
     name: "Tikim",
+    icon: "/icons/tikim.png",
     desc: "Personal expense tracker iOS app",
   },
   {
     url:
       "https://apps.apple.com/app/keystaff/id6753950371?pt=127348166&ct=db99&mt=8",
     name: "KeyStaff",
+    icon: "/icons/keystaff.png",
     desc: "A simple iOS app to learn reading music notes",
   },
 ];
@@ -80,7 +86,15 @@ const projects: Project[] = [
             href={project.url}
             class="bg-gray-100 rounded-lg p-4 flex justify-between items-center mb-2 hover:bg-gray-200"
           >
-            <div>
+            <img
+              src={project.icon}
+              alt=""
+              width="48"
+              height="48"
+              loading="lazy"
+              class="w-12 h-12 rounded-xl mr-4 shrink-0"
+            />
+            <div class="flex-1">
               <p class="text-lg font-semibold text-gray-800">{project.name}</p>
               <span class="text-sm text-gray-600">{project.desc}</span>
             </div>
