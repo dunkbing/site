@@ -7,6 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 // https://astro.build/config
 export default defineConfig({
   site: "https://dunkbing.dev",
+  trailingSlash: "never",
   output: "server",
   adapter: cloudflare(),
   integrations: [sitemap()],
