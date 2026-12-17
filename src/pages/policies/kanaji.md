@@ -5,7 +5,7 @@ title: "Kanaji App Privacy Policy"
 
 # Kanaji App Privacy Policy
 
-Last Updated: December 7, 2026
+Last Updated: December 18, 2026
 
 Kanaji is an app for learning to write Japanese: hiragana, katakana, kanji and vocabulary, with stroke-by-stroke checking and spaced repetition. This policy explains what data the app uses and when. Your decks and progress stay on your device by default; the free version shows ads, and a few optional features involve other services, all described below.
 
@@ -43,12 +43,17 @@ Kanaji Pro is a one-time purchase through Apple's In-App Purchase or Google Play
 ## Sync & Backup (optional)
 
 - **iCloud (iPhone and iPad):** if enabled, your decks and progress sync through your own private iCloud account. This data is governed by Apple's privacy policy; we cannot access it.
+- **Google Drive (Android):** if you turn on Google Drive sync, the app signs in with your Google account and keeps a copy of your decks, progress and notes in a hidden app folder in your own Google Drive, so your Android devices stay the same. The app asks only for access to that folder: it can see and change the files it created there and nothing else in your Drive. The data goes directly between your device and Google; we never receive it. Turn sync off in Settings to stop it, and delete the stored copy in Google Drive settings > Manage apps > Kanaji.
 - **Android backup:** Android may back up your decks and progress to your Google account, under your device's backup settings. We cannot access it.
 - **Backup files:** "Export" creates a file on your device and goes only where you choose to send it.
 
 ## WaniKani Import (optional)
 
 If you import your kanji from WaniKani, the API token you enter is sent only to WaniKani's servers to read your progress. It is not stored and not sent to us.
+
+## Crash Reports
+
+When the app crashes or hits an error, it sends a crash report to Sentry: the error and where it happened in the code, device model, operating system, app version and a random install ID. It does not include your name, email, decks or anything you write or draw. We use it only to fix bugs.
 
 ## Bug Reports
 
@@ -60,9 +65,10 @@ Daily reminders are scheduled on your device, only if you enable them. Home-scre
 
 ## Third-Party Services
 
-- **Google**: AdMob (ads), Google Analytics for Firebase (analytics and ad measurement), Play Billing and Android backup.
+- **Google**: AdMob (ads), Google Analytics for Firebase (analytics and ad measurement), Play Billing, Android backup and Google Drive (optional sync).
 - **Apple**: In-App Purchase, iCloud, Apple Intelligence (on device).
 - **RevenueCat**: purchase status.
+- **Sentry**: crash reports.
 - **WaniKani** (optional import) and **GitHub** (bug reports you submit).
 
 ## Children's Privacy
@@ -71,7 +77,7 @@ Kanaji is not directed at children under 13 and does not knowingly collect perso
 
 ## Your Choices
 
-You control your data. Delete decks at any time, and deleting the app removes everything stored on your device. You can manage ad consent in Settings > Privacy choices (where available), ad tracking in your device settings, and iCloud sync and reminders in the app's Settings.
+You control your data. Delete decks at any time, and deleting the app removes everything stored on your device. You can manage ad consent in Settings > Privacy choices (where available), ad tracking in your device settings, iCloud or Google Drive sync and reminders in the app's Settings.
 
 ## Changes to This Policy
 
